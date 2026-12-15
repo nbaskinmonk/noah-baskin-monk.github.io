@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<!-- saved from url=(0036)https://luke-leckie.github.io/#press -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Luke Leckie is a postdoctoral researcher at Indiana University studying cognition, semantic search, and disease dynamics using behavioral ecology, topology, and NLP.">
+<meta name="google-site-verification" content="6hFnzX-UUB706J8Utxo607j9h7XGH0_Vsw7JElk_oMM">
+<title>Luke Leckie | Postdoctoral Researcher | Cognitive Science &amp; Behavioral Ecology</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./Luke Leckie _ Postdoctoral Researcher _ Cognitive Science &amp; Behavioral Ecology_files/css2" rel="stylesheet">
+<style>
+:root {
+  --ink: #1a1a1a;
+  --paper: #f6f3ed;
+  --accent: #8b4513;
+  --muted: #6b6560;
+  --rule: #d4cfc7;
+  --highlight: #e8dfd3;
+  --font-serif: 'EB Garamond', Georgia, serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { font-size: 18px; scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-serif);
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--accent); color: var(--paper); }
+
+.container { max-width: 740px; margin: 0 auto; padding: 0 2rem; }
+
+/* --- Header --- */
+header { padding: 5rem 0 3rem; border-bottom: 1px solid var(--rule); }
+
+.header-inner { display: flex; gap: 2.2rem; align-items: flex-start; }
+
+@media (max-width: 600px) {
+  .header-inner { flex-direction: column; align-items: center; text-align: center; }
+  nav, .links-bar { justify-content: center; }
+}
+
+.portrait {
+  width: 150px; height: 150px; border-radius: 4px;
+  background: var(--highlight); border: 1px solid var(--rule);
+  flex-shrink: 0; overflow: hidden;
+  display: flex; align-items: center; justify-content: center;
+}
+
+.portrait img { width: 100%; height: 100%; object-fit: cover; }
+
+.portrait-placeholder {
+  font-family: var(--font-mono); font-size: 0.6rem;
+  color: var(--muted); letter-spacing: 0.05em; text-transform: uppercase;
+}
+
+.header-text h1 { font-size: 2.4rem; font-weight: 500; letter-spacing: -0.02em; margin-bottom: 0.3rem; }
+.header-text .subtitle { font-size: 1.05rem; color: var(--muted); font-style: italic; margin-bottom: 1.2rem; }
+
+nav { display: flex; gap: 1.8rem; flex-wrap: wrap; }
+nav a {
+  font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--muted); text-decoration: none; transition: color 0.2s;
+}
+nav a:hover { color: var(--accent); }
+
+.links-bar { margin-top: 0.8rem; display: flex; gap: 1.5rem; flex-wrap: wrap; }
+.links-bar a {
+  font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.04em;
+  color: var(--accent); text-decoration: none;
+  border-bottom: 1px solid transparent; transition: border-color 0.2s;
+}
+.links-bar a:hover { border-bottom-color: var(--accent); }
+
+/* --- Sections --- */
+section { padding: 3rem 0; border-bottom: 1px solid var(--rule); }
+section:last-of-type { border-bottom: none; }
+
+.section-label {
+  font-family: var(--font-mono); font-size: 0.65rem; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--accent); margin-bottom: 1.5rem;
+}
+
+h2 { font-size: 1.5rem; font-weight: 500; margin-bottom: 1rem; letter-spacing: -0.01em; }
+p { margin-bottom: 1rem; font-size: 1rem; }
+p:last-child { margin-bottom: 0; }
+
+a.il { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.2s; }
+a.il:hover { border-bottom-color: var(--accent); }
+
+/* --- Research images --- */
+.research-block { margin-top: 2.5rem; }
+.research-block h2 { margin-bottom: 0.8rem; }
+
+.research-images {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 1rem; margin: 1.5rem 0;
+}
+
+@media (max-width: 600px) { .research-images { grid-template-columns: 1fr; } }
+
+.research-img {
+  width: 100%; aspect-ratio: 4/3; background: var(--highlight);
+  border: 0px solid var(--rule); border-radius: 3px; overflow: hidden;
+  display: flex; align-items: center; justify-content: center; position: relative;
+}
+
+.research-img img { width: 100%; height: 100%; object-fit: cover; }
+
+.research-img .img-placeholder {
+  font-family: var(--font-mono); font-size: 0.58rem; color: var(--muted);
+  letter-spacing: 0.05em; text-transform: uppercase; text-align: center; padding: 0.5rem;
+}
+
+.research-img .caption {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  background: rgba(26, 26, 26, 0.75); color: var(--paper);
+  font-size: 0.72rem; padding: 0.4rem 0.6rem; line-height: 1.4;
+}
+
+/* --- Publications --- */
+.pub {
+  margin-bottom: 1.8rem; padding-left: 1rem;
+  border-left: 2px solid var(--rule); transition: border-color 0.2s;
+}
+.pub:hover { border-left-color: var(--accent); }
+
+.pub .venue {
+  font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--accent); margin-bottom: 0.3rem;
+}
+.pub .title { font-size: 1rem; font-weight: 500; margin-bottom: 0.25rem; line-height: 1.4; }
+.pub .authors { font-size: 0.85rem; color: var(--muted); font-style: italic; }
+.pub .doi { font-family: var(--font-mono); font-size: 0.62rem; margin-top: 0.3rem; letter-spacing: 0.04em; }
+.pub .doi a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.2s; }
+.pub .doi a:hover { border-bottom-color: var(--accent); }
+
+/* --- CV --- */
+.cv-entry { margin-bottom: 1.5rem; }
+.cv-entry .period { font-family: var(--font-mono); font-size: 0.68rem; color: var(--muted); letter-spacing: 0.04em; }
+.cv-entry .role { font-weight: 600; font-size: 1rem; margin-top: 0.15rem; }
+.cv-entry .place { font-size: 0.9rem; color: var(--muted); }
+.cv-entry .detail { font-size: 0.85rem; color: var(--muted); margin-top: 0.2rem; font-style: italic; }
+
+/* --- Press --- */
+.press-item { margin-bottom: 0.6rem; font-size: 0.9rem; }
+.press-item .outlet { font-weight: 600; }
+
+/* --- Footer --- */
+footer {
+  padding: 2.5rem 0; text-align: center;
+  font-family: var(--font-mono); font-size: 0.65rem; color: var(--muted); letter-spacing: 0.06em;
+}
+
+/* --- Fade in --- */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+header, section { animation: fadeUp 0.6s ease-out both; }
+section:nth-child(2) { animation-delay: 0.06s; }
+section:nth-child(3) { animation-delay: 0.10s; }
+section:nth-child(4) { animation-delay: 0.14s; }
+section:nth-child(5) { animation-delay: 0.18s; }
+section:nth-child(6) { animation-delay: 0.22s; }
+</style>
+</head>
+<body data-new-gr-c-s-check-loaded="14.1353.0" data-gr-ext-installed="">
+<div class="container">
+
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="header-inner">
+    <div class="portrait">
+      <img src="./Luke Leckie _ Postdoctoral Researcher _ Cognitive Science &amp; Behavioral Ecology_files/profile.jpg" alt="Luke Leckie">
+    </div>
+    <div class="header-text">
+      <section id="about">
+        <h2>About</h2>
+      <div class="subtitle">Postdoctoral researcher · Indiana University Bloomington</div>
+      <nav>
+        <a href="https://luke-leckie.github.io/#research">Research</a>
+        <a href="https://luke-leckie.github.io/#publications">Publications</a>
+        <a href="https://luke-leckie.github.io/#positions">Positions</a>
+        <a href="https://luke-leckie.github.io/#press">Press</a>
+      </nav>
+      <div class="links-bar">
+        <a href="https://luke-leckie.github.io/#" onclick="window.location='mai'+'lto:'+'lleckie'+'@'+'iu.edu'; return false;">lleckie@iu.edu</a>  
+        <a href="https://scholar.google.com/citations?user=TxlOV5AAAAAJ" target="_blank">Google Scholar</a>
+        <a href="https://github.com/Luke-Leckie" target="_blank">GitHub</a>
+        <a href="https://orcid.org/0009-0001-5693-6081" target="_blank">ORCID</a>
+      </div>
+    </section></div>
+  </div>
+</header>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <div class="section-label">About</div>
+  <p>My research investigates how organisms navigate and structure their internal and external worlds, 
+     and how these behaviours change under perturbation, with relevance for public health. </p>
+  <p>In human language, meaning traces out trajectories through semantic space. The structure of these trajectories 
+    and the dynamics with which individuals forage for semantic information provides a quantitative window into the cognition 
+    and phenomenology of psychiatric disorders, including schizophrenia and depression. </p>
+  <p>In social animals such as ants and humans, spatial structuring in the environment shapes social interactions and transmission dynamics. By modifying
+     their built environments, animal collectives can inhibit the spread of infectious disease. </p>
+  <p> My research is carried out through the lens of behavioural ecology. I develop tools from topology, 
+    natural language processing, foraging theory, and dynamical systems modelling to 
+    characterise behavioural changes across highly diverse study systems.</p>
+
+</section>
+
+<!-- ===== RESEARCH ===== -->
+<section id="research">
+  <div class="section-label">Research</div>
+
+  <div class="research-block">
+    <h2>Semantic search dynamics in naturalistic speech</h2>
+    <p>Conceptual navigation in free speech can be understood within a patch foraging framework. Efficient retrieval of semantic information balances exploitation within clusters of related conceptual information (e.g., elaborating on a topic) against exploration (e.g., transitioning to a new topic).
+       I have developed methods to model semantic foraging in naturalistic speech, revealing that the balance of 
+       exploitation-exploration varies across psychotic symptom dimensions.</p>
+       <p> By developing techniques that combine topological data analysis with semantic embeddings, my research investigates how psychiatric disturbances disrupt
+         how meaning is shaped into narrative arcs. 
+       </p>
+    <div class="research-images" style="grid-template-columns: 1fr;">
+      <div class="research-img" style="aspect-ratio: auto;">
+        <img src="./Luke Leckie _ Postdoctoral Researcher _ Cognitive Science &amp; Behavioral Ecology_files/psychiatry.png" alt="Simplicial complexes of narrative semantic trajectories">
+      </div>
+    </div>
+  </div>
+
+  <div class="research-block">
+    <h2>Architectural immunity in social insects</h2>
+    <p>My PhD (published in Science) has shown that ant groups respond to infectious disease challenges by actively modifying the
+       network structure of their nests to become more transmission inhibitory (e.g., more modular, less denseley connected).
+      This work provides the first evidence of a non-human animal manipulating the structure of their built environment as a form of epidemic defense.</p>
+    <div class="research-images" style="grid-template-columns: 1fr;">
+      <div class="research-img" style="aspect-ratio: auto;">
+        <img src="./Luke Leckie _ Postdoctoral Researcher _ Cognitive Science &amp; Behavioral Ecology_files/nests.png" alt="Micro-CT reconstructions of ant nest morphogenesis over 6 days">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PUBLICATIONS ===== -->
+<section id="publications">
+  <div class="section-label">Publications</div>
+
+  <div class="pub">
+    <div class="venue">Science · 2025</div>
+    <div class="title">Architectural immunity: ants modify their nest networks to fight epidemics</div>
+    <div class="authors"><strong>Leckie L</strong>, Sinha Andon M, Bruce K, Stroeymeyt N</div>
+    <div class="doi"><a href="https://doi.org/10.1126/science.ads5930">10.1126/science.ads5930</a></div>
+  </div>
+
+  <div class="pub">
+    <div class="venue">Preprint</div>
+    <div class="title">Integrating language model embeddings and topic modeling reveals psychosis-associated disruptions to semantic foraging in narrative recollections</div>
+    <div class="authors"><strong>Leckie L</strong>, Lundin N, Bolbecker A, Brown J, Hetrick W, Minor K, O'Donnell B, Todd P, Foster J</div>
+    <div class="doi"><a href="https://luke-leckie.github.io/#">PsyArXiv</a></div>
+  </div>
+
+  <div class="pub">
+    <div class="venue">Preprint</div>
+    <div class="title">The content and structure of dreams are coupled to affect</div>
+    <div class="authors"><strong>Leckie L</strong>, Bershad A, Heppler J, McClay M, Rappe S, Foster J</div>
+    <div class="doi"><a href="https://doi.org/10.48550/arXiv.2409.14279">arXiv: 2409.14279</a></div>
+  </div>
+
+  <div class="pub">
+    <div class="venue">Scientific Reports · 2025</div>
+    <div class="title">Synergistic effect of the next generation insecticide flupyradifurone with a fungal pathogen in the ant <em>Lasius niger</em></div>
+    <div class="authors">Schläppi D, Al-Hashemi A, Wasif V, Masson F, <strong>Leckie L</strong>, Stroeymeyt N</div>
+    <div class="doi"><a href="https://doi.org/10.1038/s41598-025-20393-z">10.1038/s41598-025-20393-z</a></div>
+  </div>
+</section>
+
+<!-- ===== POSITIONS ===== -->
+<section id="positions">
+  <div class="section-label">Positions &amp; Education</div>
+  <div class="cv-entry">
+    <div class="period">2024 – present</div>
+    <div class="role">Postdoctoral Researcher</div>
+    <div class="place">Indiana University Bloomington · Cognitive Sciences &amp; Informatics</div>
+    <div class="detail">Advisor: Prof. Jacob G. Foster</div>
+  </div>
+  <div class="cv-entry">
+    <div class="period">Sept – Dec 2024</div>
+    <div class="role">Mathematics of Intelligences Research Fellow</div>
+    <div class="place">UCLA · Institute for Pure and Applied Mathematics</div>
+  </div>
+  <div class="cv-entry">
+    <div class="period">2020 – 2024</div>
+    <div class="role">PhD in Biology</div>
+    <div class="place">University of Bristol · School of Biological Sciences</div>
+    <div class="detail">Advisor: Dr. Nathalie Stroeymeyt</div>
+  </div>
+  <div class="cv-entry">
+    <div class="period">2016 – 2020</div>
+    <div class="role">MSci Biology (1st Class)</div>
+    <div class="place">University of Bristol</div>
+  </div>
+</section>
+
+<!-- ===== PRESS ===== -->
+<section id="press">
+  <div class="section-label">Press</div>
+  <div class="press-item"><span class="outlet">National Public Radio</span> · Radio interview on ant behaviour research, Oct 2025</div>
+  <div class="press-item"><span class="outlet">Canadian Broadcasting Company</span> · Radio interview, Nov 2025</div>
+  <div class="press-item"><span class="outlet">Austrian Broadcasting Corporation (ORF)</span> · Radio interview, Oct 2025</div>
+</section>
+
+</div>
+
+<footer>
+  </footer></body><grammarly-desktop-integration data-grammarly-shadow-root="true" style="visibility: visible !important;"><template shadowrootmode="open"><style>
+      div.grammarly-desktop-integration {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+        -moz-user-select: none;
+        -webkit-user-select: none;
+        -ms-user-select:none;
+        user-select:none;
+      }
+
+      div.grammarly-desktop-integration:before {
+        content: attr(data-content);
+      }
+    </style><div aria-label="grammarly-integration" role="group" tabindex="-1" class="grammarly-desktop-integration" data-content="{&quot;mode&quot;:&quot;full&quot;,&quot;isActive&quot;:true,&quot;isUserDisabled&quot;:false}"></div></template></grammarly-desktop-integration></html>
