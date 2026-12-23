@@ -16,7 +16,7 @@ a:hover, a:focus-visible { color: #173d5d !important; }
 
 .site-header { padding: 2.0rem 0 1.0rem; border-bottom: 0.5px solid var(--line); margin-bottom: 2rem; }
 .identity { display: flex; align-items: center; gap: 1.7rem; }
-.profile-intro h1 { margin: 0 0 .2rem; color: var(--ink); font-size: clamp(2rem, 5vw, 2.8rem); }
+.profile-intro h1 { margin: 0 0 .2rem; color: var(--ink); font-size: clamp(2rem, 5vw, 2.0rem); }
 .eyebrow { margin: 0 0 .25rem; color: var(--muted); font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .subtitle, .affiliation { margin: .15rem 0; }
 .affiliation, .date, .section-note { color: var(--muted) !important; }
