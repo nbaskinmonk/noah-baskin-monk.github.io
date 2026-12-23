@@ -22,7 +22,7 @@ a:hover, a:focus-visible { color: #173d5d !important; }
 .affiliation, .date, .section-note { color: var(--muted) !important; }
 .portrait { flex: 0 0 auto; width: 142px; height: 142px; object-fit: cover; border-radius: 50%; border: 1px solid var(--line); }
 .contact-links { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: .8rem; }
-.contact-links a { display: inline-block; padding: .15rem .65rem; border: 1px solid var(--line); border-radius: 999px; font-size: .9rem; text-decoration: none; }
+.contact-links a { display: inline-block; padding: .3rem .65rem; border: 1px solid var(--line); border-radius: 999px; font-size: .9rem; text-decoration: none; }
 nav { display: flex; flex-wrap: wrap; gap: .45rem 1.35rem; margin-top: 1.7rem; }
 nav a { font-size: .94rem; font-weight: 600; text-decoration: none; }
 
