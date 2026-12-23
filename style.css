@@ -35,3 +35,28 @@ section h2 { margin: 0 0 .6rem; padding: 0 0 .3rem; border-bottom: 1px solid var
 .research-item { margin: .85rem 0; padding-left: .85rem; border-left: 3px solid #b9cedd; }
 .research-item h3 { margin: 0 0 .2rem; font-size: 1.15rem; font-weight: 600; }
 .research-item p { margin: .1rem 0; }
+
+.cv-item { display: grid; grid-template-columns: 42px minmax(0, 1fr) auto; align-items: center; gap: .8rem; padding: .65rem 0; border-bottom: 1px solid var(--line); }
+.cv-item:last-of-type { border-bottom: 0; }
+img.cv-logo { display: block; width: 36px; height: 36px; max-width: 36px; max-height: 36px; object-fit: contain; object-position: center; }
+.cv-logo-placeholder { display: flex; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 50%; color: var(--muted); font-size: .7rem; font-weight: 700; }
+.cv-copy h3 { margin: 0; color: var(--ink); font-size: 1rem; line-height: 1.35; font-weight: 600; }
+.cv-copy p { margin: .08rem 0 0; }
+.cv-affiliation { font-size: .9rem; line-height: 1.45; }
+.date { margin: 0; white-space: nowrap; font-family: var(--font-mono); font-size: .68rem; line-height: 1.45; letter-spacing: .04em; font-variant-numeric: tabular-nums; }
+
+footer { display: flex; justify-content: space-between; gap: .5rem; border-top: 1px solid var(--line); margin-top: 1.4rem; padding: .75rem 0; font-family: var(--font-mono); font-size: .65rem; letter-spacing: .06em; color: var(--muted); }
+footer p { margin: 0; }
+
+@media (max-width: 650px) {
+  body { padding: 0 1rem; }
+  .site-header { padding-top: 1rem; }
+  .identity { align-items: flex-start; gap: .75rem; }
+  img.portrait { flex-basis: 82px; width: 82px; height: 82px; max-width: 82px; }
+  .profile-intro h1 { font-size: 2rem; }
+  section h2 { font-size: 1.5rem; }
+  .cv-item { grid-template-columns: 36px minmax(0, 1fr); gap: .55rem; }
+  img.cv-logo { width: 32px; height: 32px; max-width: 32px; max-height: 32px; }
+  .date { grid-column: 2; white-space: normal; margin-top: .12rem; }
+  footer { flex-direction: column; }
+}
