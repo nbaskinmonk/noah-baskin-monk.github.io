@@ -19,7 +19,6 @@ a:hover, a:focus-visible { color: #173d5d !important; }
 .subtitle, .affiliation { margin: .12rem 0; }
 .affiliation, .date, .cv-affiliation { color: var(--muted) !important; }
 
-/* Fixed bounds keep the portrait and school marks consistent across browsers. */
 img.portrait { display: block; flex: 0 0 112px; width: 112px; height: 112px; max-width: 112px; object-fit: cover; object-position: center; border-radius: 50%; border: 1px solid var(--line); }
 .contact-links { display: flex; align-items: center; gap: .65rem; margin-top: .45rem; }
 .contact-links a { display: inline-flex; align-items: center; justify-content: center; }
