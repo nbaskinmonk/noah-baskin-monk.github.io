@@ -14,7 +14,7 @@ body { max-width: 960px; margin: 0 auto; padding: 0 1.5rem; line-height: 1.7; }
 a, a:visited { color: var(--link) !important; text-decoration-thickness: 1px; text-underline-offset: .18em; }
 a:hover, a:focus-visible { color: #173d5d !important; }
 
-.site-header { padding: 2.5rem 0 1.2rem; border-bottom: 1px solid var(--line); margin-bottom: 2rem; }
+.site-header { padding: 2.0rem 0 1.0rem; border-bottom: 0.5px solid var(--line); margin-bottom: 2rem; }
 .identity { display: flex; align-items: center; gap: 1.7rem; }
 .profile-intro h1 { margin: 0 0 .2rem; color: var(--ink); font-size: clamp(2rem, 5vw, 2.8rem); }
 .eyebrow { margin: 0 0 .25rem; color: var(--muted); font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
@@ -26,18 +26,18 @@ a:hover, a:focus-visible { color: #173d5d !important; }
 nav { display: flex; flex-wrap: wrap; gap: .45rem 1.35rem; margin-top: 1.7rem; }
 nav a { font-size: .94rem; font-weight: 600; text-decoration: none; }
 
-section { padding-top: .3rem; margin-bottom: 2.4rem; scroll-margin-top: 1rem; }
+section { padding-top: .3rem; margin-bottom: 0.5rem; scroll-margin-top: 1rem; }
 section h2 { margin-bottom: 1rem; padding-bottom: .4rem; border-bottom: 1px solid var(--line); }
 .lead { font-size: 1.15rem; }
 .research-item { margin: 1.2rem 0; padding-left: 1rem; border-left: 3px solid #b9cedd; }
 .research-item h3 { margin: 0 0 .25rem; }
 .research-item p, .timeline-item p { margin: .15rem 0; }
 .publications { padding-left: 1.25rem; }
-.publications li { margin-bottom: 1rem; }
+.publications li { margin-bottom: 0.5rem; }
 .timeline-item { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; margin: 1.2rem 0; }
 .timeline-item h3 { margin: .1rem 0; }
 .date { font-variant-numeric: tabular-nums; }
-footer { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--line); margin-top: 3rem; padding: 1rem 0; font-size: .9rem; color: var(--muted); }
+footer { display: flex; justify-content: space-between; gap: 0.5rem; border-top: 1px solid var(--line); margin-top: 2rem; padding: 1rem 0; font-size: .9rem; color: var(--muted); }
 footer p { margin: 0; }
 .contact-links {display: flex; flex-direction: row; align-items: center; gap: 15px;}
 .contact-links img {width: 30px; height: 30px; object-fit: contain;}
