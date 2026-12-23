@@ -27,7 +27,7 @@ nav { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin-top: .7rem; }
 nav a { font-size: .94rem; font-weight: 600; text-decoration: none; }
 
 section { padding-top: .15rem; margin-bottom: 1.25rem; scroll-margin-top: 1rem; }
-section h2 { margin: 0 0 .6rem; padding: 0; border: 0; }
+section h2 { margin: 0 0 .6rem; padding: 0 0 .3rem; border-bottom: 1px solid var(--line); }
 .lead { font-size: 1.12rem; }
 .research-item { margin: .85rem 0; padding-left: .85rem; border-left: 3px solid #b9cedd; }
 .research-item h3 { margin: 0 0 .2rem; }
