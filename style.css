@@ -22,7 +22,7 @@ a:hover, a:focus-visible { color: #173d5d !important; }
 .subtitle { font-size: 1.05rem; font-style: italic; }
 .affiliation, .date, .cv-affiliation { color: var(--muted) !important; }
 
-img.portrait { display: block; flex: 0 0 112px; width: 112px; height: 112px; max-width: 112px; object-fit: cover; object-position: center; border-radius: 50%; border: 1px solid var(--line); }
+img.portrait { display: block; flex: 0 0 142px; width: 142px; height: 142px; max-width: 142px; object-fit: cover; object-position: center; border-radius: 50%; border: 1px solid var(--line); }
 .contact-links { display: flex; align-items: center; gap: .65rem; margin-top: .45rem; }
 .contact-links a { display: inline-flex; align-items: center; justify-content: center; }
 .contact-links img { display: block; width: 27px; height: 27px; object-fit: contain; }
