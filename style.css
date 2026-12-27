@@ -318,3 +318,33 @@ footer p {
     flex-direction: column;
   }
 }
+
+/* Header: keep the name and navigation aligned on one row. */
+.site-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.identity { align-items: center; }
+.site-header nav {
+  justify-content: flex-end;
+  margin-top: .35rem;
+}
+
+/* CV entries: remove divider lines between items. */
+#experience .cv-item { border-bottom: 0; }
+
+/* Publications span the full CV width and read as a regular citation. */
+#experience .cv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#experience #publications { grid-column: 1 / -1; }
+#publications .publication { margin: .4rem 0 0; }
+#publications .author-name { font-weight: 700; }
+#publications .paper-title { font-style: italic; }
+
+@media (max-width: 650px) {
+  .site-header { display: block; }
+  .site-header nav { justify-content: flex-start; }
+  #experience #publications { grid-column: auto; }
+}
