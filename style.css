@@ -142,8 +142,6 @@ section h2 {
   font-size: 1rem;
 }
 
-
-/* Research: consistent spacing between topics and paragraphs */
 .research-item {
   margin: .8rem 0 1rem;
   padding-left: .85rem;
@@ -319,7 +317,6 @@ footer p {
   }
 }
 
-/* Header: keep the name and navigation aligned on one row. */
 .site-header {
   display: flex;
   align-items: flex-start;
@@ -333,10 +330,8 @@ footer p {
   margin-top: .35rem;
 }
 
-/* CV entries: remove divider lines between items. */
 #experience .cv-item { border-bottom: 0; }
 
-/* Publications span the full CV width and read as a regular citation. */
 #experience .cv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 #experience #publications { grid-column: 1 / -1; }
 #publications .publication { margin: .4rem 0 0; }
