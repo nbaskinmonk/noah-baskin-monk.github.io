@@ -344,3 +344,60 @@ footer p {
   .site-header nav { justify-content: flex-start; }
   #experience #publications { grid-column: auto; }
 }
+
+/* Responsive refinements */
+.profile-intro { min-width: 0; }
+.site-header nav { flex-shrink: 0; }
+
+@media (max-width: 650px) {
+  body { padding-inline: 1rem; }
+  .site-header {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: .65rem;
+    padding-top: 1rem;
+  }
+  .identity { align-items: flex-start; gap: .7rem; }
+  img.portrait {
+    flex: 0 0 76px;
+    width: 76px;
+    height: 76px;
+  }
+  .profile-intro { min-width: 0; }
+  .profile-intro h1 {
+    font-size: clamp(1.65rem, 7vw, 2rem);
+    line-height: 1.08;
+    overflow-wrap: anywhere;
+  }
+  .subtitle { font-size: .95rem; }
+  .affiliation { font-size: .82rem; line-height: 1.35; }
+  .site-header nav {
+    justify-content: flex-start;
+    margin-top: 0;
+    gap: .5rem 1rem;
+  }
+  .site-header nav a { font-size: .68rem; }
+  section { margin-bottom: 1rem; }
+  section h2 { font-size: 1.4rem; }
+  #experience .cv-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+  #experience #publications { grid-column: auto; }
+  #experience .cv-item {
+    grid-template-columns: 32px minmax(0, 1fr);
+    column-gap: .55rem;
+  }
+  #experience img.cv-logo {
+    width: 30px;
+    height: 30px;
+    max-width: 30px;
+    max-height: 30px;
+  }
+  #experience .cv-item h4 { font-size: 1rem; }
+  #experience .cv-item p { font-size: .84rem; }
+  #experience .cv-item .date { font-size: .58rem; }
+  #publications .publication { overflow-wrap: anywhere; }
+  footer { flex-direction: column; }
+}
